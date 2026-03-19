@@ -1,0 +1,529 @@
+* {
+    margin: 0;
+    padding-top: 5px;
+    box-sizing: border-box;
+}
+
+/* /TOPO/ */
+
+.pag1{
+    padding-left: 210px;
+}
+body {
+    background-color: rgba(226, 226, 226, 0.692);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.topo {
+    background-color: white;
+    gap: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+    padding: 10px 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.logo {
+    font-size: 30px;
+    color: #014378;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 5px 15px;
+    background-color: white;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.menu {
+    font-size: 18px;
+    color: rgb(45, 130, 228);
+    text-decoration: none;
+    background-color: rgb(247, 247, 247);
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-weight: lighter;
+    margin: 0 auto;
+}
+
+.botao {
+    font-size: 18px;
+    text-decoration: none;
+    background-color: rgb(45, 130, 228);
+    color: white;
+    border: 0px;
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-weight: lighter;
+}
+
+/* /TOPO/ */
+
+/* /CONTEÚDO/ */
+.container1 {
+    background-color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+    max-width: 600px;
+    margin-left: 150px;
+}
+
+.txt1 {
+    background-color: rgb(247, 247, 247);
+    padding: 3px 12px;
+    border-radius: 30px;
+    height: 40px;
+    line-height: 30px;
+    max-width: fit-content;
+}
+
+.txt1 span {
+    color: white;
+    background-color: #004faa;
+    padding: 2px 10px;
+    border-radius: 30px;
+}
+
+.txt2 {
+    color: #014378;
+    font-size: 45px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.txt3 {
+    color: rgb(17, 17, 17);
+    font-size: 15px;
+    font-weight: lighter;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.gratis {
+    background-color: rgb(45, 130, 228);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.trabalho {
+    background-color: rgb(247, 247, 247);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.confiavel {
+    color: rgb(45, 130, 228);
+    font-weight: lighter;
+}
+
+.confiavel span {
+    font-weight: bold;
+}
+
+.user {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 5px;
+    width: 50px;
+    height: 50px;
+}
+
+.container2 {
+    background-image: url(img/upscalemedia-transformed.png);
+    background-repeat: no-repeat;
+    border-radius: 30px;
+    padding: 10px 20px;
+    width: 600px;
+    height: 440px;
+    margin-left: 800px;
+    margin-top: -465px;
+}
+
+.container3 {
+    background-color: #FFFDED;
+    border-radius: 30px;
+    padding: 10px 20px;
+    max-width: 800px;
+    margin-left: 150px;
+    display: block;
+}
+
+.container3 a {
+    text-decoration: none;
+    text-decoration-line: none;
+}
+
+.texto {
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+    font-weight: bold;
+}
+
+.texto span {
+    color: #FFFDED;
+}
+
+.juncao {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.descubra {
+    font-size: 16px;
+    color: rgb(45, 130, 228);
+}
+
+.imagemContainer3 {
+    width: 300px;
+    height: 200px;
+    margin-top: -110px;
+}
+
+.container4 {
+    background-color: #D8EBF7;
+    border-radius: 30px;
+    padding: 10px 20px;
+    width: 300px;
+    height: 190px;
+    margin-left: 1004px;
+    margin-top: -235px;
+    
+}
+
+.abordagem {
+    font-size: 17px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.space {
+    color: #D8EBF7;
+}
+
+.abordagem span {
+    font-weight: lighter;
+    font-size: 15px;
+}
+
+.junte {
+    font-size: 15px;
+}
+
+/* /CRIAR CONTA/ */
+
+.container5 {
+    background-color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+    max-width: 850px;
+    height: 500px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+.criacao h1 {
+    font-size: 50px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: row;
+}
+
+.criacao p {
+    padding-left: 10px;
+    font-size: 15px;
+    font-weight: lighter;
+}
+
+.criacao {
+    padding-left: 10px;
+    padding-top: 50px;
+    text-align: left;
+    max-width: 800px;
+}
+
+.criacao2 {
+    padding-left: 70px;
+    font-size: 25px;
+}
+
+.container5 h1 {
+    color: #014378;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.entrar {
+    font-size: 15px;
+}
+
+.botao2 {
+    font-size: 15px;
+    text-decoration: none;
+    background-color: rgb(45, 130, 228);
+    color: white;
+    border: 0px;
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-weight: lighter;
+    padding-left: 70px;
+    padding-right: 70px;
+
+}
+
+.entrar {
+    padding-left: 12px;
+}
+
+.entrar a {
+    text-decoration: none;
+}
+
+.textopag2 {
+    max-width: 370px;
+}
+
+.container5 {
+    background-color: white;
+    border-radius: 30px;
+    padding: 40px;
+    max-width: 850px;
+    margin: 0 auto;
+
+    /* 🔹 importante: lado a lado */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    /* espaço entre texto e imagem */
+}
+
+.criacao {
+    flex: 1;
+    /* ocupa metade do espaço */
+    padding: 0;
+    /* tira o padding excessivo */
+}
+
+.imagempag2 {
+    flex: 1;
+    /* ocupa metade do espaço */
+    height: 600px;
+    position: static;
+    /* tira o absolute */
+    margin-left: -50px;
+}
+
+/* Formulário alinhado */
+.criacao2 {
+    padding-left: 0;
+    /* zera o padding que deslocava */
+    margin-top: 20px;
+    /* espaço entre texto e form */
+}
+
+/* NOSSOS SERVIÇOS */
+
+.container6 {
+    background-color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.servicos {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.servicos h2 {
+    font-size: 50px;
+    color: #002060;
+    margin-bottom: 10px;
+}
+
+.servicos p {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.icon img {
+    width: 75px;
+}
+
+.iconphone img {
+    width: 55px;
+    margin-top: -26.6px;
+}
+
+.card h3 {
+    color: #002060;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    font-size: 14px;
+}
+
+/* ASSINATURAS */
+
+.container7 {
+    background-color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.assinaturas {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.assinaturas h2 {
+    font-size: 50px;
+    color: #002060;
+    margin-bottom: 10px;
+}
+
+.preco {
+    color: black;
+}
+
+.preco span {
+    font-size: 15px;
+    font-weight: lighter;
+    color: #555;
+}
+
+.assinaturas p {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.assinaturas .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.select {
+    display: none;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #2d82e4;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover .select {
+  display: inline-block;
+}
+
+.card:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transform: translateY(-4px);
+}
+
+.container8{
+     background-color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.produtos {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.produtos h2 {
+    font-size: 50px;
+    color: #002060;
+    margin-bottom: 10px;
+}
+
+.cartoestextos {
+    color: black;
+}
+
+.cartoestextos span {
+    font-size: 15px;
+    font-weight: lighter;
+    color: #555;
+}
+
+.produtos p {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.produtos .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.more {
+    display: none;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #2d82e4;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover .more {
+  display: inline-block;
+}
+
+.card:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transform: translateY(-4px);
+}
