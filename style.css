@@ -6,9 +6,13 @@
 
 /* /TOPO/ */
 
-.pag1{
-    padding-left: 210px;
+.pag1 {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    padding: 20px;
 }
+
 body {
     background-color: rgba(226, 226, 226, 0.692);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -66,8 +70,8 @@ body {
     background-color: white;
     border-radius: 30px;
     padding: 10px 20px;
-    max-width: 600px;
-    margin-left: 150px;
+    width: 48%;
+    box-sizing: border-box;
 }
 
 .txt1 {
@@ -144,21 +148,32 @@ body {
 .container2 {
     background-image: url(img/upscalemedia-transformed.png);
     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
     border-radius: 30px;
     padding: 10px 20px;
-    width: 600px;
+    width: 48%;
     height: 440px;
-    margin-left: 800px;
-    margin-top: -465px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.linha-inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    gap: 5px;
+    width: 100%;
 }
 
 .container3 {
     background-color: #FFFDED;
     border-radius: 30px;
-    padding: 10px 20px;
-    max-width: 800px;
-    margin-left: 150px;
-    display: block;
+    padding: 20px;
+    width: 65%;
+    box-sizing: border-box;
 }
 
 .container3 a {
@@ -189,20 +204,16 @@ body {
 }
 
 .imagemContainer3 {
-    width: 300px;
-    height: 200px;
-    margin-top: -110px;
+    width: 200px;
+    height: auto;
 }
 
 .container4 {
     background-color: #D8EBF7;
     border-radius: 30px;
-    padding: 10px 20px;
-    width: 300px;
-    height: 190px;
-    margin-left: 1004px;
-    margin-top: -235px;
-    
+    padding: 20px;
+    width: 35%;
+    box-sizing: border-box;
 }
 
 .abordagem {
@@ -304,36 +315,29 @@ body {
     max-width: 850px;
     margin: 0 auto;
 
-    /* 🔹 importante: lado a lado */
+    
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 40px;
-    /* espaço entre texto e imagem */
+   
 }
 
 .criacao {
     flex: 1;
-    /* ocupa metade do espaço */
     padding: 0;
-    /* tira o padding excessivo */
 }
 
 .imagempag2 {
     flex: 1;
-    /* ocupa metade do espaço */
     height: 600px;
     position: static;
-    /* tira o absolute */
     margin-left: -50px;
 }
 
-/* Formulário alinhado */
 .criacao2 {
     padding-left: 0;
-    /* zera o padding que deslocava */
     margin-top: 20px;
-    /* espaço entre texto e form */
 }
 
 /* NOSSOS SERVIÇOS */
@@ -457,16 +461,16 @@ body {
 }
 
 .card:hover .select {
-  display: inline-block;
+    display: inline-block;
 }
 
 .card:hover {
-  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-  transform: translateY(-4px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transform: translateY(-4px);
 }
 
-.container8{
-     background-color: white;
+.container8 {
+    background-color: white;
     border-radius: 30px;
     padding: 10px 20px;
     width: 1200px;
@@ -520,10 +524,10 @@ body {
 }
 
 .card:hover .more {
-  display: inline-block;
+    display: inline-block;
 }
 
 .card:hover {
-  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-  transform: translateY(-4px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transform: translateY(-4px);
 }
