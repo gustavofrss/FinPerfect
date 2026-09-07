@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding-top: 5px;
+    box-sizing: border-box;
+}
+
+/* /TOPO/ */
+
+.pag1 {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    padding: 20px;
+}
+
+body {
+    background-color: rgba(226, 226, 226, 0.692);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.topo {
+    background-color: white;
+    gap: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+    padding: 10px 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.logo {
+    font-size: 30px;
+    color: #014378;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 5px 15px;
+    background-color: white;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.menu {
+    font-size: 18px;
+    color: rgb(45, 130, 228);
+    text-decoration: none;
+    background-color: rgb(247, 247, 247);
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-weight: lighter;
+    margin: 0 auto;
+}
+
+.botao {
+    font-size: 18px;
+    text-decoration: none;
+    background-color: rgb(45, 130, 228);
+    color: white;
+    border: 0px;
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-weight: lighter;
+}
+
+/* /TOPO/ */
+
+/* /CRIAR CONTA/ */
+
+.container5 {
+    background-color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+    max-width: 850px;
+    height: 500px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+.criacao h1 {
+    font-size: 50px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: row;
+}
+
+.criacao p {
+    padding-left: 10px;
+    font-size: 15px;
+    font-weight: lighter;
+}
+
+.criacao {
+    padding-left: 10px;
+    padding-top: 50px;
+    text-align: left;
+    max-width: 800px;
+}
+
+.criacao2 {
+    padding-left: 70px;
+    font-size: 25px;
+}
+
+.container5 h1 {
+    color: #014378;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.entrar {
+    font-size: 15px;
+}
+
+.botao2 {
+    font-size: 15px;
+    text-decoration: none;
+    background-color: rgb(45, 130, 228);
+    color: white;
+    border: 0px;
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-weight: lighter;
+    padding-left: 70px;
+    padding-right: 70px;
+
+}
+
+.entrar {
+    padding-left: 12px;
+}
+
+.entrar a {
+    text-decoration: none;
+}
+
+.textopag2 {
+    max-width: 370px;
+}
+
+.container5 {
+    background-color: white;
+    border-radius: 30px;
+    padding: 40px;
+    max-width: 850px;
+    margin: 0 auto;
+
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+   
+}
+
+.criacao {
+    flex: 1;
+    padding: 0;
+}
+
+.imagempag2 {
+    flex: 1;
+    height: 600px;
+    position: static;
+    margin-left: -50px;
+}
+
+.criacao2 {
+    padding-left: 0;
+    margin-top: 20px;
+}

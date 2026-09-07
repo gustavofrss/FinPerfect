@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding-top: 5px;
+    box-sizing: border-box;
+}
+
+/* /TOPO/ */
+
+.pag1 {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    padding: 20px;
+}
+
+body {
+    background-color: rgba(226, 226, 226, 0.692);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.topo {
+    background-color: white;
+    gap: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+    padding: 10px 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.logo {
+    font-size: 30px;
+    color: #014378;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 5px 15px;
+    background-color: white;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.menu {
+    font-size: 18px;
+    color: rgb(45, 130, 228);
+    text-decoration: none;
+    background-color: rgb(247, 247, 247);
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-weight: lighter;
+    margin: 0 auto;
+}
+
+.botao {
+    font-size: 18px;
+    text-decoration: none;
+    background-color: rgb(45, 130, 228);
+    color: white;
+    border: 0px;
+    padding: 5px 15px;
+    border-radius: 30px;
+    font-weight: lighter;
+}
+
+/* /TOPO/ */
+
+/* /CONTEÚDO/ */
+.container1 {
+    background-color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+    width: 48%;
+    box-sizing: border-box;
+}
+
+.txt1 {
+    background-color: rgb(247, 247, 247);
+    padding: 3px 12px;
+    border-radius: 30px;
+    height: 40px;
+    line-height: 30px;
+    max-width: fit-content;
+}
+
+.txt1 span {
+    color: white;
+    background-color: #004faa;
+    padding: 2px 10px;
+    border-radius: 30px;
+}
+
+.txt2 {
+    color: #014378;
+    font-size: 45px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.txt3 {
+    color: rgb(17, 17, 17);
+    font-size: 15px;
+    font-weight: lighter;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.gratis {
+    background-color: rgb(45, 130, 228);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.trabalho {
+    background-color: rgb(247, 247, 247);
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.confiavel {
+    color: rgb(45, 130, 228);
+    font-weight: lighter;
+}
+
+.confiavel span {
+    font-weight: bold;
+}
+
+.user {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 5px;
+    width: 50px;
+    height: 50px;
+}
+
+.container2 {
+    background-image: url(/img/upscalemedia-transformed.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 30px;
+    padding: 10px 20px;
+    width: 48%;
+    height: 400px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.linha-inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    gap: 5px;
+    width: 100%;
+}
+
+.container3 {
+    background-color: #FFFDED;
+    border-radius: 30px;
+    padding: 20px;
+    width: 65%;
+    box-sizing: border-box;
+}
+
+.container3 a {
+    text-decoration: none;
+    text-decoration-line: none;
+}
+
+.texto {
+    font-size: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+    font-weight: bold;
+}
+
+.texto span {
+    color: #FFFDED;
+}
+
+.juncao {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.descubra {
+    font-size: 16px;
+    color: rgb(45, 130, 228);
+}
+
+.imagemContainer3 {
+    width: 200px;
+    height: auto;
+}
+
+.container4 {
+    background-color: #D8EBF7;
+    border-radius: 30px;
+    padding: 20px;
+    width: 35%;
+    box-sizing: border-box;
+}
+
+.abordagem {
+    font-size: 17px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.space {
+    color: #D8EBF7;
+}
+
+.abordagem span {
+    font-weight: lighter;
+    font-size: 15px;
+}
+
+.junte {
+    font-size: 15px;
+}
